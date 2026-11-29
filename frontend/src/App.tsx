@@ -1,22 +1,15 @@
 import { Link, Route, Routes } from "react-router";
 import HomePage from "./pages/HomePage";
 import CarsPage from "./pages/CarsPage";
+import Header from "./components/Header";
 
 function App() {
   return (
     <>
-      <header>
-        <nav>
-          <ul>
-            <li>
-              <Link to="/">Accueil !</Link>
-            </li>
-          </ul>
-        </nav>
-      </header>
+      <Header />
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/:id" element={<CarsPage />} />
+        <Route path="/voitures/:id" element={<CarsPage />} />
       </Routes>
       <footer></footer>
     </>

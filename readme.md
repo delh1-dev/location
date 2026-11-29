@@ -51,8 +51,9 @@ le suget
   - un bouton "supprimer"
   - ajouter une confirmation
   - ajouter des toasts
-
   - supprimer un article
+- Header
+  - ajouter le Logo et menu de navigationdans le header
 
 -
 - créer un PBacklog

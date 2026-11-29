@@ -1,0 +1,36 @@
+.Logo {
+  width: 150px;
+  height: auto;
+  margin-right: 500px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 20px 40px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #222;
+  font-size: 20px;
+}
+
+.nav a:hover {
+  color: #d62828;
+}
+
+.links {
+  display: flex;
+  gap: 150px;
+}
+
+.button {
+  background-color: rgb(214, 208, 208);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-left: auto;
+}
