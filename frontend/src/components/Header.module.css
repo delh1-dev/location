@@ -1,3 +1,7 @@
+.header {
+  border-bottom: 3px solid red;
+}
+
 .Logo {
   width: 150px;
   height: auto;
@@ -33,4 +37,5 @@
   padding: 10px 20px;
   border-radius: 6px;
   margin-left: auto;
+  gap: 10px;
 }

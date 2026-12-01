@@ -1,9 +1,10 @@
 import styles from "./Header.module.css";
 import { Link } from "react-router";
+import { FaUser } from "react-icons/fa";
 
 const Header = () => {
   return (
-    <header>
+    <header className={styles.header}>
       <nav className={styles.nav}>
         <img src="/Logo.png" alt="Logo CarRent" className={styles.Logo} />
         <div className={styles.links}>
@@ -12,7 +13,7 @@ const Header = () => {
           <Link to="/Contact">Contact</Link>
         </div>
         <Link to="/Connexion" className={styles.button}>
-          Connexion
+          <FaUser></FaUser>Connexion
         </Link>
       </nav>
     </header>

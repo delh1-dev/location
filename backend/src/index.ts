@@ -1,4 +1,4 @@
-import express from "express";
+import express, { json } from "express";
 import { config } from "dotenv";
 import cors from "cors";
 import { Pool } from "pg";
@@ -8,6 +8,7 @@ const PORT = process.env.API_PORT;
 const app = express();
 
 app.use(cors());
+app.use(json());
 
 const db = new Pool({
   host: process.env.PG_HOST,
@@ -38,6 +39,20 @@ app.delete("/voitures/:id", async (req, res) => {
     Number(req.params.id),
   ]);
   res.json(rows[0]);
+});
+
+app.post("/voitures", async (req, res) => {
+  const { rows } = await db.query(
+    `INSERT INTO voitures (marque, modele, prix_par_jour, disponible) VALUES ($1, $2, $3, $4)`,
+    [
+      req.body.marque,
+      req.body.modele,
+      req.body.prix_par_jour,
+      req.body.disponible,
+    ],
+  );
+
+  res.json(rows);
 });
 
 app.listen(PORT, () => {

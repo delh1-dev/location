@@ -1,0 +1,86 @@
+.banner {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  object-position: center;
+}
+
+.img {
+  width: 100%;
+  height: 700px;
+}
+
+.hero {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 70px;
+}
+.hero p {
+  font-size: 50px;
+}
+
+.flag {
+  display: flex;
+  width: 410px;
+  height: 20px;
+}
+
+.green {
+  flex: 1;
+  background-color: green;
+}
+
+.white {
+  flex: 1;
+  background-color: white;
+}
+
+.red {
+  flex: 1;
+  background-color: red;
+}
+
+.search {
+  position: absolute;
+  bottom: 33%;
+  width: 60%;
+  height: 50px;
+  background: #f5f6fa;
+  border-radius: 12px;
+  left: 50%;
+  transform: translatex(-50%);
+  display: flex;
+  gap: 150px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 5px red;
+}
+
+.field input {
+  padding: 6px;
+  font-size: 20px;
+  border-radius: 10px;
+  gap: 10px;
+  margin: 10px;
+}
+.field select {
+  padding: 8px;
+  font-size: 20px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.button {
+  display: flex;
+  background-color: red;
+  padding: 12px 60px;
+  border-radius: 10px;
+  gap: 10px;
+  color: white;
+  font-size: 16px;
+}

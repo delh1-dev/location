@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import type { Car } from "../types/Car";
-import { toast } from "react-toastify";
+import Banner from "../components/Banner";
 
 export default function HomePage() {
   const [voitures, setVoitures] = useState<Car[]>([]);
@@ -17,6 +17,7 @@ export default function HomePage() {
 
   return (
     <>
+      <Banner />
       <h1>CarRent!</h1>
       {voitures.map((voiture) => {
         return (

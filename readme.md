@@ -52,6 +52,20 @@ le suget
   - ajouter une confirmation
   - ajouter des toasts
   - supprimer un article
+- créer un log
+- [sql] requete d'insertion
+- [back] nouvelle route
+  - utilisation de req.body
+  - ajout de app.use(json())
+  - ATTENTION AUX INJECTIONS SQL
+- [front] formulaire
+  - créer nouvelle page
+  - update menu navigation
+  - créer formulaire
+    - onSubmit
+    - FormData
+    - fetch
+
 - Header
   - ajouter le Logo et menu de navigationdans le header
 
