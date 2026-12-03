@@ -38,10 +38,6 @@ export default function HomePage() {
             <h3>Kilométrage illimité</h3>
           </div>
         </div>
-        <h2>Contact</h2>
-        <p>Email : contact@carrent.com</p>
-        <p>Téléphone : 39 06 1234 5678</p>
-        <p>Adresse : Via del Corso 120, 00186 Roma, Italia.</p>
       </section>
     </>
   );

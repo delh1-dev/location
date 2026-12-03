@@ -2,6 +2,7 @@ import { Route, Routes } from "react-router";
 import HomePage from "./pages/HomePage";
 import CarsPage from "./pages/CarsPage";
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 import ReservationsPage from "./pages/ReservationsPage";
 import EditReservationsPage from "./pages/EditReservationsPage";
 
@@ -18,7 +19,7 @@ function App() {
           element={<EditReservationsPage />}
         />
       </Routes>
-      <footer></footer>
+      <Footer></Footer>
     </>
   );
 }
