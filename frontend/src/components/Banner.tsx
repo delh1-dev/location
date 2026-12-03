@@ -1,4 +1,4 @@
-import styles from "./banner.module.css";
+import styles from "../styles/banner.module.css";
 import { FiSearch } from "react-icons/fi";
 import { FaCar } from "react-icons/fa";
 import { FaCalendarAlt } from "react-icons/fa";

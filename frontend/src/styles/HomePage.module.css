@@ -1,0 +1,53 @@
+.liste {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 24px;
+}
+
+.title {
+  text-align: center;
+  font-size: 40px;
+}
+
+.title::before,
+.title::after {
+  content: "";
+  display: inline-block;
+  width: 890px;
+  height: 3px;
+  background-color: red;
+  vertical-align: middle;
+  margin: 0 15px;
+}
+
+.contact {
+  padding: 5px 10px;
+  text-align: center;
+  background-color: #f5f5f5;
+  border-top: 3px solid red;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.contact p {
+  margin: 8px 0;
+}
+.avantages {
+  display: flex;
+  justify-content: center;
+  gap: 300px;
+}
+
+.avantage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.avantage h3 {
+  font-size: 30px;
+}

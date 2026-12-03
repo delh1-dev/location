@@ -1,0 +1,25 @@
+.titre {
+  color: red;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+.form input {
+  padding: 10px;
+}
+
+.form button {
+  padding: 10px;
+  background-color: red;
+  color: white;
+  border-radius: 10px;
+}
+
+.chevaux {
+  font-size: 25px;
+}

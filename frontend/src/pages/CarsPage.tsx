@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router";
 import type { Car } from "../types/Car";
 import { toast } from "react-toastify";
+import CarCard from "../components/CarCard";
 
 export default function LogPage() {
   const { id } = useParams();

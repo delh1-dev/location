@@ -2,7 +2,8 @@ import { Route, Routes } from "react-router";
 import HomePage from "./pages/HomePage";
 import CarsPage from "./pages/CarsPage";
 import Header from "./components/Header";
-import CreateCarPage from "./pages/CreateCarPage";
+import ReservationsPage from "./pages/ReservationsPage";
+import EditReservationsPage from "./pages/EditReservationsPage";
 
 function App() {
   return (
@@ -11,7 +12,11 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/voitures/:id" element={<CarsPage />} />
-        <Route path="/createCar" element={<CreateCarPage />} />
+        <Route path="/reservation/:id" element={<ReservationsPage />} />
+        <Route
+          path="/reservationPage/:id/edit"
+          element={<EditReservationsPage />}
+        />
       </Routes>
       <footer></footer>
     </>

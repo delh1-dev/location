@@ -1,4 +1,4 @@
-import styles from "./Header.module.css";
+import styles from "../styles/Header.module.css";
 import { Link } from "react-router";
 import { FaUser } from "react-icons/fa";
 
@@ -9,8 +9,8 @@ const Header = () => {
         <img src="/Logo.png" alt="Logo CarRent" className={styles.Logo} />
         <div className={styles.links}>
           <Link to="/">Accueil</Link>
-          <Link to="/Voitures">Nos voitures</Link>
-          <Link to="/Contact">Contact</Link>
+          <a href="/#voitures">Nos voitures</a>
+          <a href="/#contact">Contact</a>
         </div>
         <Link to="/Connexion" className={styles.button}>
           <FaUser></FaUser>Connexion

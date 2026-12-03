@@ -29,6 +29,8 @@
 .links {
   display: flex;
   gap: 150px;
+  font-family:
+    Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif, Arial, sans-serif;
 }
 
 .button {
