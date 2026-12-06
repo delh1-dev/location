@@ -5,7 +5,7 @@ import { FaCalendarAlt } from "react-icons/fa";
 
 const Banner = () => {
   return (
-    <section className={styles.Banner}>
+    <section className={styles.banner}>
       <img src="/Banner.png" alt="Banner" className={styles.img} />
       <div className={styles.hero}>
         <h1>Louer ta voiture en toute simplicité</h1>

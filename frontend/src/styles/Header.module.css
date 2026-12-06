@@ -41,3 +41,57 @@
   margin-left: auto;
   gap: 10px;
 }
+
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* Version mobile */
+@media (max-width: 760px) {
+  .header {
+    width: 100%;
+  }
+
+  .nav {
+    padding: 15px 20px;
+    justify-content: space-between;
+  }
+
+  .Logo {
+    width: 120px;
+    margin-right: 0;
+  }
+
+  .burger {
+    display: block;
+    font-size: 28px;
+    color: #222;
+    z-index: 1001;
+  }
+
+  .links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px;
+    z-index: 1000;
+  }
+
+  .links.open {
+    display: flex;
+  }
+
+  .nav {
+    position: relative;
+  }
+}

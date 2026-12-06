@@ -34,8 +34,13 @@ app.get("/voitures/:id", async (req, res) => {
   res.json(rows[0]);
 });
 
-app.delete("/voitures/:id", async (req, res) => {
-  const { rows } = await db.query("DELETE FROM voitures WHERE id=$1", [
+app.get("/reservations", async (req, res) => {
+  const { rows } = await db.query("SELECT * FROM reservations");
+  res.json(rows);
+});
+
+app.delete("/reservations/:id", async (req, res) => {
+  const { rows } = await db.query("DELETE FROM reservations WHERE id=$1", [
     Number(req.params.id),
   ]);
   res.json(rows[0]);
@@ -77,12 +82,12 @@ app.get("/reservations/:id", async (req, res) => {
   res.json(rows[0]);
 });
 
-app.put("/Reservations/:id", async (req, res) => {
+app.put("/reservations/:id", async (req, res) => {
   const { id } = req.params;
-  const { title, content } = req.body;
+  const { nom_client, email, date_debut, date_fin } = req.body;
   const { rows } = await db.query(
-    `UPDATE log SET title=$1, content=$2 WHERE id=$3`,
-    [title, content, id],
+    `UPDATE reservations SET nom_client=$1, email=$2, date_debut=$3, date_fin=$4 WHERE id=$5`,
+    [nom_client, email, date_debut, date_fin, id],
   );
   res.json(rows[0]);
 });

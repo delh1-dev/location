@@ -25,3 +25,22 @@
 .copyright {
   font-size: 14px;
 }
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 15px;
+  }
+
+  .socials {
+    gap: 15px;
+  }
+
+  .Logo {
+    width: 90px;
+  }
+
+  .copyright {
+    font-size: 12px;
+    text-align: center;
+  }
+}

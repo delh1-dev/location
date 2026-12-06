@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import type { Car } from "../types/Car";
 import { toast } from "react-toastify";
-import CarCard from "../components/CarCard";
 
-export default function LogPage() {
+export default function CarsPage() {
   const { id } = useParams();
   const navigate = useNavigate();
   const [Car, setCar] = useState<Car | null>(null);
@@ -35,8 +34,10 @@ export default function LogPage() {
 
   return (
     <article>
+      <img src={Car.image} alt={`${Car.marque} ${Car.modele}`} />
       <h2>
-        {Car.marque} (n°{id})<button onClick={hDeletevoitures}>X</button>
+        {Car.marque} (n°{id})<button onClick={hDeletevoitures}>♻️</button>
+        <Link to={`/voitures/${id}`}>📝</Link>
       </h2>
       <h3>{Car.modele}</h3>
       <p>{Car.prix_par_jour} € par jour</p>

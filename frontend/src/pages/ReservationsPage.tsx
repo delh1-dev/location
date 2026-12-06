@@ -36,6 +36,11 @@ export default function ReservationsPage() {
       <div>
         <h2>
           {voiture.marque} {voiture.modele}
+          <img
+            className={styles.img}
+            src={voiture.image}
+            alt={`${voiture.marque} ${voiture.modele}`}
+          />
         </h2>
         <p className={styles.chevaux}>{voiture.chevaux} Chevaux</p>
       </div>
@@ -59,7 +64,7 @@ export default function ReservationsPage() {
           date_fin
           <input type="date" name="date_fin" />
         </label>
-        <button type="submit">Confirmer la réservation</button>
+        <button type="submit">Confirmation de réservation</button>
       </form>
     </>
   );

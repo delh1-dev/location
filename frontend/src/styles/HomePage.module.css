@@ -6,19 +6,9 @@
 }
 
 .title {
+  margin: Top;
   text-align: center;
   font-size: 40px;
-}
-
-.title::before,
-.title::after {
-  content: "";
-  display: inline-block;
-  width: 890px;
-  height: 3px;
-  background-color: red;
-  vertical-align: middle;
-  margin: 0 15px;
 }
 
 .contact h2 {
@@ -43,4 +33,26 @@
 
 .avantage h3 {
   font-size: 30px;
+}
+
+@media (max-width: 768px) {
+  .liste {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .avantages {
+    overflow: hidden;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .avantage h3 {
+    font-size: 20px;
+  }
 }

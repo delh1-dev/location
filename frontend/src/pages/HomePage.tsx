@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router";
 import type { Car } from "../types/Car";
 import Banner from "../components/Banner";
 import CarCard from "../components/CarCard";
@@ -32,7 +31,7 @@ export default function HomePage() {
             <h3>Paiement sécurisé</h3>
           </div>
           <div className={styles.avantage}>
-            <h3>Assistance 24h/24 et 7j/7</h3>
+            <h3>Assistance 24h/24 </h3>
           </div>
           <div className={styles.avantage}>
             <h3>Kilométrage illimité</h3>

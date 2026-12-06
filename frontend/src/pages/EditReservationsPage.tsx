@@ -1,21 +1,21 @@
 import { useEffect, useState, type SubmitEvent } from "react";
-import { useNavigate, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import type { Reservations } from "../types/Car";
 import { toast } from "react-toastify";
 
 export default function EditReservationsPage() {
   const { id } = useParams();
   const navigate = useNavigate();
-  const [Reservations, setReservations] = useState<Reservations | null>(null);
+  const [reservation, setReservation] = useState<Reservations | null>(null);
 
   useEffect(() => {
     async function fetchData() {
       const rawData = await fetch(`http://localhost:3000/reservations/${id}`);
       const cleanData = (await rawData.json()) as Reservations;
-      setReservations(cleanData);
+      setReservation(cleanData);
     }
     fetchData();
-  }, []);
+  }, [id]);
 
   const hSubmit = async (evt: SubmitEvent<HTMLFormElement>) => {
     evt.preventDefault();
@@ -27,36 +27,68 @@ export default function EditReservationsPage() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(data),
     });
-    navigate(`/${id}`);
-    toast("Article modifié avec succès !");
+
+    navigate("/");
+    toast("Réservation modifiée avec succès !");
   };
 
-  if (Reservations === null) {
-    return <p>Waiting for Log n°{id}...</p>;
+  const hDelete = async () => {
+    const ok = window.confirm(
+      "Voulez-vous vraiment supprimer cette réservation ?",
+    );
+    if (!ok) return;
+
+    await fetch(`http://localhost:3000/reservations/${id}`, {
+      method: "DELETE",
+    });
+
+    navigate("/");
+    toast("Réservation supprimée avec succès !");
+  };
+
+  if (reservation === null) {
+    return <p>Chargement de la réservation n°{id}...</p>;
   }
 
   return (
     <article>
       <h1>
-        Edition du Reservations n°{id}: {Reservations.nom_client}
+        Édition de la réservation n°{id} : {reservation.nom_client}
       </h1>
       <form onSubmit={hSubmit}>
         <label>
-          Titre
+          Nom du client
           <input
             type="text"
-            name="title"
-            defaultValue={Reservations.nom_client}
+            name="nom_client"
+            defaultValue={reservation.nom_client}
           />
         </label>
         <label>
-          Contenu
-          <textarea
-            name="content"
-            defaultValue={Reservations.nom_client}
-          ></textarea>
+          Email
+          <input type="email" name="email" defaultValue={reservation.email} />
+        </label>
+        <label>
+          Date de début
+          <input
+            type="date"
+            name="date_debut"
+            defaultValue={reservation.date_debut}
+          />
+        </label>
+        <label>
+          Date de fin
+          <input
+            type="date"
+            name="date_fin"
+            defaultValue={reservation.date_fin}
+          />
         </label>
         <button type="submit">Enregistrer</button>
+        <button type="button" onClick={hDelete}>
+          x♻️
+        </button>
+        <Link to={`/editreservations/${id}`}>📝</Link>
       </form>
     </article>
   );
