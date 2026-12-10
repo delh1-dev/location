@@ -18,8 +18,8 @@ const Header = () => {
           </Link>
           <a href="/#voitures">Nos voitures</a>
           <a href="/#contact">Contact</a>
-          <Link to="/Connexion" className={styles.button}>
-            <FaUser /> Connexion
+          <Link to="/login" className={styles.button}>
+            <FaUser /> Login
           </Link>
         </div>
       </nav>

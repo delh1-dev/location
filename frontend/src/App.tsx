@@ -5,6 +5,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ReservationsPage from "./pages/ReservationsPage";
 import EditReservationsPage from "./pages/EditReservationsPage";
+import LoginPage from "./pages/LoginPage";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           path="/reservationPage/:id/edit"
           element={<EditReservationsPage />}
         />
+        <Route path="/login" element={<LoginPage />} />
       </Routes>
       <Footer></Footer>
     </>
