@@ -1,0 +1,161 @@
+.banner {
+  position: relative;
+  width: 100%;
+  height: 700px;
+}
+
+.img {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  max-width: 500px;
+}
+
+.hero h1 {
+  font-size: 70px;
+}
+
+.hero p {
+  font-size: 50px;
+}
+
+.flag {
+  display: flex;
+  width: 410px;
+  height: 20px;
+}
+
+.green {
+  flex: 1;
+  background-color: green;
+}
+
+.white {
+  flex: 1;
+  background-color: white;
+}
+
+.red {
+  flex: 1;
+  background-color: red;
+}
+
+.search {
+  position: absolute;
+  bottom: -5%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  display: flex;
+  gap: 150px;
+  align-items: center;
+  padding: 12px;
+  background: #f5f6fa;
+  border: 1px solid red;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.field input {
+  padding: 6px;
+  font-size: 20px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.field select {
+  padding: 8px;
+  font-size: 20px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.button {
+  display: flex;
+  background-color: red;
+  padding: 12px 60px;
+  border-radius: 10px;
+  gap: 10px;
+  color: white;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    height: 560px;
+  }
+
+  .img {
+    height: 560px;
+  }
+
+  .hero {
+    top: 4%;
+    left: 5%;
+    max-width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .flag {
+    width: 150px;
+    height: 15px;
+  }
+
+  .search {
+    position: absolute;
+    bottom: -5%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 94%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+
+  .field {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .field input,
+  .field select {
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    padding: 3px 5px;
+    font-size: 12px;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid #222;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .field select {
+    max-width: 180px;
+  }
+
+  .button {
+    justify-content: center;
+    padding: 6px;
+    font-size: 12px;
+  }
+}
