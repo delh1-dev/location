@@ -75,7 +75,8 @@ le suget
   - La page de réservation affiche les informations de la voiture choisie et un formulaire à remplir et le button pour confirmer
 - footer
   - le footer contient le logo, les informations de contact, les liens vers les réseaux sociaux et le copyright
-
+- page login
+  - formulaire avec email, mot de passe et bouton de connexion
 -
 - créer un PBacklog
 - créer un SBacklog
