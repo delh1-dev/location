@@ -2,8 +2,12 @@ import styles from "./banner.module.css";
 import { FiSearch } from "react-icons/fi";
 import { FaCar } from "react-icons/fa";
 import { FaCalendarAlt } from "react-icons/fa";
+import { useState } from "react";
 
 const Banner = () => {
+  const [date_bebut, setDate_Debut] = useState("");
+  const [date_fin, setDate_fin] = useState("");
+  const [categorie, setCategorie] = useState("");
   return (
     <section className={styles.Banner}>
       <img src="/Banner.png" alt="Banner" className={styles.img} />
