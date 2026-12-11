@@ -8,7 +8,7 @@ const Footer = () => {
         <nav className={styles.nav}>
           <img src="/Logo.png" alt="Logo CarRent" className={styles.Logo} />
         </nav>
-        <a href="/#contact">Contact</a>
+        <a href="/#contact">Contatti@carrent.it</a>
         <a href="https://facebook.com">
           <FaFacebook />
         </a>

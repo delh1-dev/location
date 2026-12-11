@@ -5,7 +5,6 @@
 .Logo {
   width: 150px;
   height: auto;
-  margin-right: 500px;
 }
 
 .nav {
@@ -28,6 +27,8 @@
 
 .links {
   display: flex;
+  margin: 0;
+  justify-content: center;
   gap: 150px;
   font-family:
     Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif, Arial, sans-serif;
@@ -38,7 +39,6 @@
   color: white;
   padding: 10px 20px;
   border-radius: 6px;
-  margin-left: auto;
   gap: 10px;
 }
 
@@ -50,7 +50,6 @@
   cursor: pointer;
 }
 
-/* Version mobile */
 @media (max-width: 760px) {
   .header {
     width: 100%;
