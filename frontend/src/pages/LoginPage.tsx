@@ -8,7 +8,7 @@ const LoginPage = () => {
     const data = Object.fromEntries(formData);
   };
   return (
-    <div>
+    <div className={styles.card}>
       <h1>Login</h1>
       <form className={styles.login} onSubmit={hSubmit}>
         <label>

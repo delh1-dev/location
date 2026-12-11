@@ -1,21 +1,31 @@
+.card {
+  text-align: center;
+}
+
 .img {
-  max-width: 300px;
+  width: 400px;
+  height: 400px;
   display: block;
+  margin: 0 auto;
 }
 
 .titre {
   color: red;
+  text-align: center;
 }
 
 .form {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   max-width: 400px;
+  margin: 0 auto;
 }
 
 .form input {
-  padding: 10px;
+  display: flex;
+  padding: 5px;
+  border-radius: 8px;
 }
 
 .form button {
@@ -25,7 +35,7 @@
   border-radius: 10px;
 }
 
-.chevaux {
+.puissance {
   font-size: 25px;
 }
 
@@ -35,7 +45,7 @@
     padding: 0 15px;
   }
 
-  .chevaux {
+  .puissance {
     font-size: 18px;
   }
 }

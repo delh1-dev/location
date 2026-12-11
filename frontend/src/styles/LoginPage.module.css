@@ -1,3 +1,11 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
 .login {
   display: flex;
   flex-direction: column;
@@ -11,5 +19,18 @@
   gap: 4px;
 }
 .button {
-  color: red;
+  background-color: red;
+}
+
+@media (max-width: 768px) {
+  .card {
+    min-height: 400px;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .login {
+    width: 100%;
+    max-width: 350px;
+  }
 }

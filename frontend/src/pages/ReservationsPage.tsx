@@ -33,16 +33,16 @@ export default function ReservationsPage() {
   }
   return (
     <>
-      <div>
+      <div className={styles.card}>
+        <img
+          className={styles.img}
+          src={voiture.image}
+          alt={`${voiture.marque} ${voiture.modele}`}
+        />
         <h2>
           {voiture.marque} {voiture.modele}
-          <img
-            className={styles.img}
-            src={voiture.image}
-            alt={`${voiture.marque} ${voiture.modele}`}
-          />
         </h2>
-        <p className={styles.chevaux}>{voiture.chevaux} Chevaux</p>
+        <p className={styles.puissance}>{voiture.puissance} CH</p>
       </div>
 
       <h1 className={styles.titre}>Réserver cette voiture</h1>

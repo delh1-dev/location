@@ -51,10 +51,11 @@
   position: absolute;
   bottom: -5%;
   left: 50%;
+  justify-content: center;
   transform: translateX(-50%);
-  width: 60%;
+  max-width: 900px;
   display: flex;
-  gap: 150px;
+  gap: 20px;
   align-items: center;
   padding: 12px;
   background: #f5f6fa;
@@ -80,7 +81,7 @@
 .button {
   display: flex;
   background-color: red;
-  padding: 12px 60px;
+  padding: 12px 20px;
   border-radius: 10px;
   gap: 10px;
   color: white;

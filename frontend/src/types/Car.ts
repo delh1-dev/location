@@ -5,7 +5,7 @@ export type Car = {
   prix_par_jour: number;
   disponible: boolean;
   image: string;
-  chevaux: string;
+  puissance: string;
 };
 
 export type Reservations = {
